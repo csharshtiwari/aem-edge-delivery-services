@@ -14,7 +14,7 @@
 
 :root {
   /* colors */
-  --background-color: rgb(126, 63, 63);
+  --background-color: rgb(126 63 63);
   --light-color: #f8f8f8;
   --dark-color: #505050;
   --text-color: #131313;
