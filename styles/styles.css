@@ -10,6 +10,8 @@
  * governing permissions and limitations under the License.
  */
 
+@import url('./energy-home.css');
+
 :root {
   /* colors */
   --background-color: rgb(126, 63, 63);

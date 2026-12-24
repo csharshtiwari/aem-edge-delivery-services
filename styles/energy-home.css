@@ -1,0 +1,263 @@
+body.energy-home {
+  --background-color: #f4f7f3;
+  --light-color: #fff;
+  --dark-color: #526a6d;
+  --text-color: #102d34;
+  --link-color: #08736c;
+  --link-hover-color: #064e4a;
+  --nav-height: 76px;
+
+  background: #f4f7f3;
+  color: #102d34;
+  font-size: 17px;
+}
+
+.energy-home header .nav-wrapper {
+  position: sticky;
+  top: 0;
+  background: #102d34;
+  color: #f4f7f3;
+}
+
+.energy-home header nav {
+  max-width: 1320px;
+  color: #f4f7f3;
+}
+
+.energy-home header nav .nav-hamburger button {
+  background: transparent;
+  color: #f4f7f3;
+}
+
+.energy-home header .nav-brand {
+  flex-basis: 180px;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+}
+
+.energy-home .energy-brand:any-link {
+  display: inline-flex;
+  flex-direction: column;
+  color: inherit;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.energy-home .energy-brand strong {
+  font-size: 20px;
+  letter-spacing: 0.12em;
+}
+
+.energy-home .energy-brand span {
+  margin-top: 5px;
+  color: #d4ed82;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+}
+
+.energy-home .section {
+  margin: 0;
+}
+
+.energy-home .hero-section {
+  padding: clamp(64px, 9vw, 120px) 24px;
+  background:
+    radial-gradient(circle at 85% 20%, rgb(88 165 142 / 22%), transparent 34%),
+    linear-gradient(125deg, #102d34, #17474a);
+  color: #f4f7f3;
+}
+
+.energy-home .hero-section .energy-hero-wrapper {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+.energy-home .eyebrow {
+  margin: 0 0 14px;
+  color: #08736c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.energy-home .hero-section .eyebrow {
+  color: #d4ed82;
+}
+
+.energy-home .hero-section .button.primary,
+.energy-home .contact-section .button.primary {
+  border-color: #d4ed82;
+  background: #d4ed82;
+  color: #102d34;
+}
+
+.energy-home .hero-section .button.primary:hover,
+.energy-home .contact-section .button.primary:hover {
+  border-color: #e5f5b1;
+  background: #e5f5b1;
+  color: #102d34;
+}
+
+.energy-home .solutions-section,
+.energy-home .stories-section,
+.energy-home .impact-section,
+.energy-home .contact-section {
+  padding: clamp(56px, 8vw, 96px) 24px;
+}
+
+.energy-home .solutions-section > .default-content-wrapper,
+.energy-home .stories-section > .default-content-wrapper,
+.energy-home .impact-section > .default-content-wrapper,
+.energy-home .contact-section > .default-content-wrapper {
+  max-width: 1180px;
+  margin: 0 auto 32px;
+}
+
+.energy-home .solutions-section h2,
+.energy-home .stories-section h2,
+.energy-home .impact-section h2,
+.energy-home .contact-section h2 {
+  max-width: 780px;
+  margin: 0 0 16px;
+  font-size: clamp(32px, 4vw, 52px);
+  letter-spacing: -0.04em;
+}
+
+.energy-home .solutions-section > .cards-wrapper,
+.energy-home .stories-section > .cards-wrapper {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.energy-home .cards > ul {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 18px;
+}
+
+.energy-home .cards > ul > li {
+  min-height: 220px;
+  border: 1px solid #dce7e3;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgb(16 45 52 / 5%);
+}
+
+.energy-home .cards .cards-card-body {
+  margin: 0;
+  padding: 28px;
+}
+
+.energy-home .cards-card-body h3 {
+  margin: 18px 0 10px;
+  font-size: 24px;
+  letter-spacing: -0.025em;
+}
+
+.energy-home .cards-card-body p:last-child {
+  color: #526a6d;
+  font-size: 15px;
+}
+
+.energy-home .solution-number {
+  margin: 0;
+  color: #08736c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.energy-home .impact-section {
+  background: #102d34;
+  color: #f4f7f3;
+}
+
+.energy-home .impact-section > .default-content-wrapper {
+  max-width: 1180px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.energy-home .impact-section .eyebrow {
+  color: #d4ed82;
+}
+
+.energy-home .impact-section > .default-content-wrapper > p:not(.eyebrow) {
+  max-width: 650px;
+  color: #c7d9d6;
+}
+
+.energy-home .impact-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1180px;
+  margin: 44px auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.energy-home .impact-section .impact-metrics li {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 1px solid rgb(244 247 243 / 24%);
+  padding-top: 20px;
+  color: #c7d9d6;
+  font-size: 14px;
+}
+
+.energy-home .impact-metrics strong {
+  color: #d4ed82;
+  font-size: clamp(38px, 5vw, 58px);
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.energy-home .contact-section {
+  background: #dcebb4;
+  text-align: center;
+}
+
+.energy-home .contact-section > .default-content-wrapper {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.energy-home .contact-section .eyebrow {
+  color: #315d4f;
+}
+
+.energy-home .contact-section h2 {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.energy-home .contact-section > .default-content-wrapper > p:last-child {
+  margin-top: 28px;
+}
+
+.energy-home footer {
+  background: #0b2228;
+  color: #c7d9d6;
+}
+
+.energy-home footer .footer > .section {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 36px 24px;
+}
+
+.energy-home footer .energy-brand:any-link {
+  color: #f4f7f3;
+}
+
+@media (width < 760px) {
+  .energy-home .impact-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .energy-home .cards > ul > li {
+    min-height: 0;
+  }
+}

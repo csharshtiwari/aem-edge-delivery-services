@@ -1,0 +1,55 @@
+.energy-hero {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.energy-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 88px);
+}
+
+.energy-hero-layout > div:first-child {
+  max-width: 620px;
+}
+
+.energy-hero-layout > div:first-child .eyebrow {
+  color: #d4ed82;
+}
+
+.energy-hero-layout h1 {
+  margin: 20px 0;
+  color: #f5f8f3;
+  font-size: clamp(42px, 6vw, 76px);
+  letter-spacing: -0.055em;
+  line-height: 1.02;
+}
+
+.energy-hero-layout > div:last-child > p {
+  margin: 0;
+}
+
+.energy-hero-layout > div:first-child > p:not(.eyebrow) {
+  max-width: 560px;
+  color: #c7d9d6;
+  font-size: clamp(17px, 2vw, 21px);
+}
+
+.energy-hero-layout img {
+  display: block;
+  width: 100%;
+  border: 1px solid rgb(227 242 138 / 22%);
+  border-radius: 28px;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 22%);
+}
+
+@media (width < 760px) {
+  .energy-hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .energy-hero-layout img {
+    max-height: 360px;
+  }
+}
